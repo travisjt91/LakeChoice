@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#071c2c" />
+  <title>LakeCast Utah</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <p class="eyebrow">Utah lake conditions</p>
+      <h1>LakeCast</h1>
+      <p class="hero__lead">Pick your activity. Pick right now or tomorrow. See which lake is worth the drive.</p>
+      <div class="status-pill" id="lastUpdated">Loading live weather...</div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="controls card">
+      <div class="control-block">
+        <label for="activitySelect">Activity</label>
+        <select id="activitySelect" aria-label="Activity">
+          <option value="wakesurfing">Wakesurfing</option>
+          <option value="wakeboarding">Wakeboarding</option>
+          <option value="skiing">Water skiing</option>
+          <option value="swimming">Swimming</option>
+          <option value="fishing">Fishing</option>
+        </select>
+      </div>
+
+      <div class="toggle-group" role="group" aria-label="Timeframe">
+        <button class="toggle active" data-timeframe="now">Right now</button>
+        <button class="toggle" data-timeframe="tomorrow">Tomorrow</button>
+      </div>
+    </section>
+
+    <section class="trust card">
+      <h2>Trust & transparency</h2>
+      <p>Wind and weather forecasts come from <strong>Open-Meteo</strong>. Water temperature attempts to use <strong>USGS parameter 00010</strong> where a nearby station exists; otherwise it is clearly labeled as an estimate. Wind forecasts are imperfect, especially near canyons and reservoirs, so each ranking shows the forecast source and confidence.</p>
+    </section>
+
+    <section class="summary" id="summary"></section>
+    <section class="rankings" id="rankings" aria-live="polite"></section>
+  </main>
+
+  <template id="lakeCardTemplate">
+    <article class="lake-card card">
+      <div class="lake-card__top">
+        <div>
+          <p class="rank"></p>
+          <h2 class="lake-name"></h2>
+          <p class="reason"></p>
+        </div>
+        <div class="score-wrap">
+          <span class="score"></span>
+          <span class="score-label">score</span>
+        </div>
+      </div>
+
+      <div class="metrics"></div>
+
+      <details class="score-details">
+        <summary>Why this score?</summary>
+        <div class="why"></div>
+      </details>
+
+      <details class="source-details">
+        <summary>Data sources & caveats</summary>
+        <div class="sources"></div>
+      </details>
+    </article>
+  </template>
+
+  <footer>
+    <p>LakeCast is a planning tool, not a safety service. Always check local closures, weather warnings, and posted conditions before entering the water.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
