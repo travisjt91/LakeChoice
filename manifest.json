@@ -1,9 +1,9 @@
 {
-  "name": "LakeCast Utah",
-  "short_name": "LakeCast",
+  "name": "LakeChoice Utah",
+  "short_name": "LakeChoice",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#06131f",
-  "theme_color": "#071c2c",
+  "background_color": "#061421",
+  "theme_color": "#061421",
   "icons": []
 }
