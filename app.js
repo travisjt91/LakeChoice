@@ -14,7 +14,7 @@ const lakes = [
     lat: 40.405, lon: -111.525,
     level: "79% full", levelScore: 86, baseWaterF: 68, crowd: 62,
     ramp: "Open", quality: "Clear",
-    image: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1400&q=70",
+    image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1400&q=70",
     map: "https://www.google.com/maps/search/?api=1&query=Deer+Creek+Reservoir+Utah",
     conditionUrl: "https://stateparks.utah.gov/parks/deer-creek/current-conditions/",
     cameras: [
@@ -29,7 +29,7 @@ const lakes = [
     lat: 40.620, lon: -111.425,
     level: "77% full", levelScore: 84, baseWaterF: 68, crowd: 56,
     ramp: "Open", quality: "Clear",
-    image: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1400&q=70",
+    image: "https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=1400&q=70",
     map: "https://www.google.com/maps/search/?api=1&query=Jordanelle+Reservoir+Utah",
     conditionUrl: "https://stateparks.utah.gov/parks/jordanelle/current-conditions/",
     cameras: [
@@ -45,7 +45,7 @@ const lakes = [
     lat: 40.235, lon: -111.735,
     level: "Normal", levelScore: 88, baseWaterF: 74, crowd: 48,
     ramp: "Open", quality: "Watch algae",
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=70",
+    image: "https://images.unsplash.com/photo-1566024287286-457247b70310?auto=format&fit=crop&w=1400&q=70",
     map: "https://www.google.com/maps/search/?api=1&query=Utah+Lake+State+Park",
     conditionUrl: "https://stateparks.utah.gov/parks/utah-lake/current-conditions/",
     cameras: [
@@ -62,7 +62,7 @@ const lakes = [
     lat: 41.255, lon: -111.825,
     level: "Normal", levelScore: 88, baseWaterF: 71, crowd: 70,
     ramp: "Busy", quality: "Clear",
-    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=70",
+    image: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1400&q=70",
     map: "https://www.google.com/maps/search/?api=1&query=Pineview+Reservoir+Utah",
     conditionUrl: "https://www.visitogden.com/blog/how-to-pineview/",
     cameras: [
@@ -78,7 +78,7 @@ const lakes = [
     lat: 41.950, lon: -111.330,
     level: "Normal", levelScore: 90, baseWaterF: 66, crowd: 58,
     ramp: "Open", quality: "Clear",
-    image: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1400&q=70",
+    image: "https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=1400&q=70",
     map: "https://www.google.com/maps/search/?api=1&query=Bear+Lake+State+Park+Utah",
     conditionUrl: "https://stateparks.utah.gov/parks/bear-lake/",
     cameras: [
@@ -94,7 +94,7 @@ const lakes = [
     lat: 37.120, lon: -113.380,
     level: "80% full", levelScore: 88, baseWaterF: 76, crowd: 64,
     ramp: "Open", quality: "Algae watch",
-    image: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1400&q=70",
+    image: "https://images.unsplash.com/photo-1518623489648-a173ef7824f3?auto=format&fit=crop&w=1400&q=70",
     map: "https://www.google.com/maps/search/?api=1&query=Sand+Hollow+State+Park",
     conditionUrl: "https://stateparks.utah.gov/parks/sand-hollow/",
     cameras: [
@@ -109,7 +109,7 @@ const lakes = [
     lat: 37.190, lon: -113.400,
     level: "Normal", levelScore: 88, baseWaterF: 75, crowd: 52,
     ramp: "Open", quality: "Clear",
-    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=70",
+    image: "https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?auto=format&fit=crop&w=1400&q=70",
     map: "https://www.google.com/maps/search/?api=1&query=Quail+Creek+State+Park",
     conditionUrl: "https://stateparks.utah.gov/parks/quail-creek/",
     cameras: [
@@ -124,7 +124,7 @@ const lakes = [
     lat: 40.910, lon: -109.420,
     level: "Normal", levelScore: 90, baseWaterF: 64, crowd: 45,
     ramp: "Open", quality: "Clear",
-    image: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1400&q=70",
+    image: "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1400&q=70",
     map: "https://www.google.com/maps/search/?api=1&query=Flaming+Gorge+Reservoir",
     conditionUrl: "https://flaminggorgecountry.com/Flaming-Gorge-Reservoir",
     cameras: [
