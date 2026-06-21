@@ -86,6 +86,7 @@
           <div>
             <p class="area-label"></p>
             <h2 class="lake-name"></h2>
+            <span class="verdict-inline"></span>
           </div>
           <a class="map-link" target="_blank" rel="noopener">Map</a>
         </div>
@@ -93,13 +94,18 @@
         <p class="one-liner"></p>
 
         <div class="window-strip"></div>
-        <div class="metrics"></div>
-        <div class="camera-strip"></div>
 
-        <details class="source-details">
-          <summary>Sources</summary>
-          <div class="sources"></div>
-        </details>
+        <button class="details-toggle">Details ↓</button>
+        <div class="details-panel">
+          <div class="metrics"></div>
+          <div class="camera-strip"></div>
+          <div class="community-report-wrap"></div>
+          <div class="notif-wrap"></div>
+          <details class="source-details">
+            <summary>Sources</summary>
+            <div class="sources"></div>
+          </details>
+        </div>
       </div>
     </article>
   </template>
